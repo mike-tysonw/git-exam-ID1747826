@@ -11,7 +11,8 @@ Students are required to demonstrate their understanding of Git version control 
 The responsitory initially contains the following files:
 
 - readme.md
-- -Additional files may be added during the examination
+- This is Github Example Project
+- Additional files may be added during the examination
 
 Each file must be property tracked using Git.
 
